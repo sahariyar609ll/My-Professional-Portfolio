@@ -172,3 +172,42 @@ footer input, textarea{
     width: 500px;
     height: 50px;
 }
+/* Responsive Media query */
+.hide{
+    display: none;
+}
+@media screen and (max-width:576px) {
+    .header-container, nav, .languages, .column-parent{
+        flex-direction: column;
+        margin: 0px;
+    }
+    nav ul{
+        flex-direction: column;
+    }
+    .header-container img{
+        width: 100%;
+    }
+    header{
+        background-image: none;
+    }
+    .header-title{
+        font-size: 30px;
+    }
+    .header-container .btn-primary {
+        margin-bottom: 10px;
+    }
+    .about{
+        padding: 0px;
+        margin: 0px;
+    }
+    .contact{
+        flex-direction: column;
+    }
+    main{
+        margin: 0;
+    }
+    footer{
+        flex-direction: column;
+        padding: 0;
+    }
+}
